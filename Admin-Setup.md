@@ -1,2 +1,4 @@
 To create a master user (administrator account):
-go to /signup/?admin=true&key=mcawis3003
+go `/signup/?admin=true&key=ADMIN_KEY`
+
+`ADMIN_KEY` should be set as an environment variable
